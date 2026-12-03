@@ -20,7 +20,6 @@
 - [Funcionalidades](#-funcionalidades)
 - [Secciones de la app](#-secciones-de-la-app)
 - [Base de datos](#-base-de-datos)
-- [Cuentas de acceso](#-cuentas-de-acceso)
 - [Edición con Python](#-edición-con-python)
 - [Tecnologías](#-tecnologías)
 
@@ -166,18 +165,6 @@ La sección **StatsBomb** permite explorar y añadir jugadores de:
 - Botón de recarga para forzar actualización de datos
 - Filtro por liga y búsqueda por nombre o club
 - Importación selectiva por jugador
-
----
-
-## 🔑 Cuentas de Acceso
-
-| Usuario | Contraseña | Rol |
-|---|---|---|
-| Carlos Fernández | scout123 | Head Scout |
-| Ana Martínez | scout456 | Analista Scout |
-| Diego Ruiz | scout789 | Scout Territorial |
-
-> Puedes crear nuevas cuentas desde la pantalla de login → "Crear cuenta"
 
 ---
 
